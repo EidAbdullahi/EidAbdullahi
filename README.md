@@ -1,47 +1,55 @@
-# 👋 Hi, I'm Eid Abdullahi
+# 👋 Eid Abdullahi
 
-### Software Engineer | Full-Stack Developer | Technology Enthusiast
+### Software Engineer | Full-Stack Developer
 
-I'm a Software Engineer based in **Nairobi, Kenya**, passionate about building modern web applications, solving real-world problems, and exploring emerging technologies.
+\<p align="left">
+&#x20; \<a href="mailto\:YOUR_EMAIL_ADDRESS">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/EidAbdullahi/](https://www.linkedin.com/in/EidAbdullahi/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/EidAbdullahi](https://github.com/EidAbdullahi)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=EidAbdullahi&style=for-the-badge&color=blueviolet](https://komarev.com/ghpvc/?username=EidAbdullahi\&style=for-the-badge\&color=blueviolet)" alt="Profile Views"/>
+\</p>
 
-- 💻 Full-Stack Software Development
-- 🐍 Python and Django Development
-- ⚛️ React and TypeScript Development
-- 🔥 Firebase and Database Management
-- 🤖 Artificial Intelligence and Data
-- 🎓 Software Development training at Moringa School
+I'm **Eid Abdullahi**, a Software Engineer based in Nairobi, Kenya. I enjoy designing, developing, and building modern software solutions that solve real-world problems.
+
+I have a background in software development, with experience in Python, Django, JavaScript, and modern web technologies. I'm passionate about exploring new technologies, developing scalable applications, and working with data and artificial intelligence.
+
+- 🌍 Location: Nairobi, Kenya
+- 🎓 Software Development — Moringa School
+- 💻 Full-Stack Web Development
+- 🤖 Interested in Artificial Intelligence and Data Science
+- 🚀 Always learning, building, and exploring new technologies
 
 ---
 
-## 🌐 Connect With Me
-
-\<p align="left">   \<a href="[https://www.linkedin.com/in/EidAbdullahi/](https://www.linkedin.com/in/EidAbdullahi/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/EidAbdullahi](https://github.com/EidAbdullahi)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="mailto\:YOUR_EMAIL_ADDRESS">     \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>   \</a> \</p>
-
----
-
-## 🛠️ My Technology Stack
+## 🛠️ My Tech Stack
 
 ### 💻 Programming Languages
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,ts,html,css](https://skillicons.dev/icons?i=python,js,ts,html,css)" alt="Python, JavaScript, TypeScript, HTML5 and CSS3"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,javascript,typescript,html,css](https://skillicons.dev/icons?i=python,javascript,typescript,html,css)" alt="Python, JavaScript, TypeScript, HTML and CSS"/>
 \</p>
 
-### ⚛️ Frameworks and Libraries
+### ⚛️ Frameworks & Libraries
 
 \<p align="left">   \<img src="[https://skillicons.dev/icons?i=django,react,tailwind,bootstrap,vite](https://skillicons.dev/icons?i=django,react,tailwind,bootstrap,vite)" alt="Django, React, Tailwind CSS, Bootstrap and Vite"/> \</p>
 
-### 🗄️ Databases and Backend Services
+### 🗄️ Databases & Backend Services
 
 \<p align="left">   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,firebase](https://skillicons.dev/icons?i=postgres,mysql,firebase)" alt="PostgreSQL, MySQL and Firebase"/> \</p>
 
-### ⚙️ Development Tools and Platforms
+### ⚙️ Tools & Platforms
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,npm,git,github,vscode,linux](https://skillicons.dev/icons?i=nodejs,npm,git,github,vscode,linux)" alt="Node.js, npm, Git, GitHub, Visual Studio Code and Linux"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,nodejs,npm](https://skillicons.dev/icons?i=git,github,vscode,linux,nodejs,npm)" alt="Git, GitHub, VS Code, Linux, Node.js and npm"/>
 \</p>
 
-### ☁️ Hosting and Deployment
+### ☁️ Hosting & Infrastructure
 
 \<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=firebase,apache](https://skillicons.dev/icons?i=firebase,apache)" alt="Firebase and Apache"/>
@@ -53,25 +61,24 @@ I'm a Software Engineer based in **Nairobi, Kenya**, passionate about building m
 
 ### 🏨 Crown Point Hotel
 
-A modern hotel website and booking management platform for Crown Point Hotel in Eastleigh, Nairobi.
+A modern hotel website and booking management platform developed for Crown Point Hotel in Eastleigh, Nairobi.
 
-**Technologies:** React, TypeScript, Tailwind CSS, Firebase and Vite.
+**Technologies:** React 19, TypeScript, Tailwind CSS v4, Firebase and Vite.
 
-- Responsive hotel website.
-- Room categories and accommodation details.
-- Guest booking inquiries.
-- WhatsApp booking integration.
-- Reception booking management.
-- Firebase database and authentication.
+- Responsive hotel website and room showcases.
+- Guest booking inquiries and WhatsApp integration.
+- Room and accommodation management.
+- Reception booking dashboard.
+- Firebase authentication and Firestore database.
 
-🔗 [View Crown Point Hotel](https://github.com/EidAbdullahi/crown)
+🔗 [**View Project on GitHub**](https://github.com/EidAbdullahi/crown)
 
 ---
 
 ## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=EidAbdullahi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=EidAbdullahi\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Statistics"/>
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=EidAbdullahi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=EidAbdullahi\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="Eid Abdullahi GitHub Statistics"/>
 &#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=EidAbdullahi&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=EidAbdullahi\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
 \</p>
 
@@ -83,11 +90,11 @@ A modern hotel website and booking management platform for Crown Point Hotel in 
 
 ## 🎯 Areas of Interest
 
-- Full-Stack Web Development
-- Backend Development
-- Frontend Engineering
+- Full-Stack Software Development
+- Backend Development with Python and Django
+- Frontend Development with React and TypeScript
 - Database Design and Management
-- Artificial Intelligence
+- Artificial Intelligence and Machine Learning
 - Data Science
 - Cloud Computing
 - Software Architecture
